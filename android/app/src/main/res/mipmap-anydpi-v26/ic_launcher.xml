@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adaptive icon MeatWise (Android 8+): latar hitam #000000 + logo tulisan
+     resmi MeatWise di dalam safe zone 66dp. Dibuat oleh
+     tool/generate_app_icons.swift. Monochrome = themed icon Android 13+. -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/ic_launcher_background" />
+    <foreground android:drawable="@mipmap/ic_launcher_foreground" />
+    <monochrome android:drawable="@mipmap/ic_launcher_foreground" />
+</adaptive-icon>
